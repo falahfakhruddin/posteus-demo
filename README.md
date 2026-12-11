@@ -24,7 +24,7 @@ Redeploy: copy `dist/` plus an empty `.nojekyll` into a clone of `posteus-demo`,
 ## Test notes (for QA)
 - Login: pick a role card, any password. Role switcher and **Reset data demo** are in the yellow bar at the top. No PIN any more.
 - Staf Depan (Rizky): `#/kasir/nota` blank note (auto number, date, customer picker with "Tambah pelanggan baru" without a code,
-  Buat Nota Baru / Cari Nota / Ubah Nota / Riwayat Nota). Item search Enter or **F2** opens `#/kasir/barang` (Daftar Barang), **Esc** returns.
+  Buat Nota Baru / Cari Nota / Ubah Nota / Riwayat Nota). Typing in the item search shows the matching Daftar Barang list right under it (tap to add, Enter adds a single match, **Esc** back to the note); **F2** opens the full list `#/kasir/barang`.
   **F4** prints: "Mau dicetak apa?" Struk 80 mm or Faktur A5/A4 (10 items per page), stamped BELUM DIBAYAR.
   `#/kasir/riwayat` all notes, search by any part of the note number (ending matches first) or customer name, filters Semua hari ini / Belum dibayar / Lunas / Hutang,
   actions Ubah, Cetak ulang, Hapus (unpaid only, no reason). `#/kasir/ubah/<no>`: unpaid = items/qty/delivery editable; paid = items locked, only name/address/phone.
