@@ -26,7 +26,7 @@ Redeploy: copy `dist/` plus an empty `.nojekyll` into a clone of `posteus-demo`,
 - Staf Depan (Rizky): `#/kasir/nota` blank note (auto number, date, customer picker with "Tambah pelanggan baru" without a code,
   Buat Nota Baru / Cari Nota / Ubah Nota / Riwayat Nota). Item search Enter or **F2** opens `#/kasir/barang` (Daftar Barang), **Esc** returns.
   **F4** prints: "Mau dicetak apa?" Struk 80 mm or Faktur A5/A4 (10 items per page), stamped BELUM DIBAYAR.
-  `#/kasir/riwayat` all notes, search by last 5 digits or customer name, filters Semua hari ini / Belum dibayar / Lunas / Hutang,
+  `#/kasir/riwayat` all notes, search by any part of the note number (ending matches first) or customer name, filters Semua hari ini / Belum dibayar / Lunas / Hutang,
   actions Ubah, Cetak ulang, Hapus (unpaid only, no reason). `#/kasir/ubah/<no>`: unpaid = items/qty/delivery editable; paid = items locked, only name/address/phone.
 - Kasir Pembayaran (Ida): `#/kasir/bayar` Terima Pembayaran list (unpaid notes + SISA PEMBAYARAN RETUR `RTR-xxxx`), `#/kasir/bayar/<no>`
   left method list Tunai, Transfer Bank, QRIS, Kartu EDC, Deposit (Daftar Deposit picker by code), Hutang (limit panel, blocked above limit), Pisah bayar.
